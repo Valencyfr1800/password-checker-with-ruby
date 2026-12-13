@@ -1,4 +1,4 @@
-Password Checker with Ruby
+## Password Checker with Ruby
 
 A small command-line tool that estimates password strength without attempting to crack the password. It reviews length and character variety, flags several common patterns, assigns a score, estimates average brute-force search time at three example guessing rates, and offers practical improvement tips.
 
